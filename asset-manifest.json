@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/thalassara-site/static/css/main.d3b62465.css",
+    "main.js": "/thalassara-site/static/js/main.d567ee6d.js",
+    "index.html": "/thalassara-site/index.html",
+    "main.d3b62465.css.map": "/thalassara-site/static/css/main.d3b62465.css.map",
+    "main.d567ee6d.js.map": "/thalassara-site/static/js/main.d567ee6d.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d3b62465.css",
+    "static/js/main.d567ee6d.js"
+  ]
+}
